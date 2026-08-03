@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitchen 22 Fast Food Restaurant | Kempton Park</title>
+<meta name="description" content="Kitchen 22 Fast Food Restaurant in Kempton Park, South Africa. Fresh burgers, pizza, fried chicken, wraps & more. 5.0★ rated. Order, book a table or visit us today.">
+<meta property="og:title" content="Kitchen 22 Fast Food Restaurant">
+<meta property="og:description" content="Fresh, Hot & Delicious – Every Bite Matters. Kempton Park's 5.0★ rated fast food restaurant.">
+<meta property="og:type" content="restaurant.restaurant">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Kitchen 22 Fast Food Restaurant",
+  "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+  "telephone": "+27100232622",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7 Noordrand Road",
+    "addressLocality": "Kempton Park",
+    "postalCode": "1620",
+    "addressCountry": "ZA"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "128"
+  },
+  "servesCuisine": "Fast Food",
+  "priceRange": "$$"
+}
+</script>
+
+<style>
+:root{
+  --red:#C62828;
+  --red-dark:#8E1B1B;
+  --gold:#F9A825;
+  --gold-light:#FFC94A;
+  --white:#FFFFFF;
+  --cream:#FFF8F0;
+  --charcoal:#212121;
+  --charcoal-soft:#3A322E;
+  --radius:14px;
+  --shadow: 0 14px 34px rgba(33,17,10,.14);
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--cream);
+  color:var(--charcoal);
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:'Poppins',sans-serif; font-weight:800; color:var(--charcoal);}
+a{text-decoration:none; color:inherit;}
+img{max-width:100%; display:block;}
+.container{max-width:1240px; margin:0 auto; padding:0 24px;}
+section{position:relative;}
+.eyebrow{
+  font-family:'Montserrat',sans-serif;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-size:.78rem;
+  color:var(--red);
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold);display:inline-block;}
+.section-head{max-width:640px; margin:0 auto 46px; text-align:center;}
+.section-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem); line-height:1.15;}
+.section-head p{color:#6b5f57; margin-top:12px; font-size:1.02rem;}
+.btn{
+  font-family:'Montserrat',sans-serif;
+  font-weight:700;
+  font-size:.86rem;
+  letter-spacing:.03em;
+  padding:14px 26px;
+  border-radius:100px;
+  border:none;
+  cursor:pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  transition:.28s;
+  position:relative;
+  overflow:hidden;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--red),var(--red-dark));
+  color:#fff;
+  box-shadow:0 10px 24px rgba(198,40,40,.35);
+}
+.btn-primary:hover{background:linear-gradient(135deg,var(--gold),#E08E00); box-shadow:0 12px 26px rgba(249,168,37,.4); transform:translateY(-2px);}
+.btn-outline{
+  background:transparent;
+  border:2px solid var(--charcoal);
+  color:var(--charcoal);
+}
+.btn-outline:hover{background:var(--charcoal); color:#fff; transform:translateY(-2px);}
+.btn-light{background:#fff; color:var(--red); box-shadow:0 10px 24px rgba(0,0,0,.12);}
+.btn-light:hover{background:var(--gold); color:#fff; transform:translateY(-2px);}
+.btn-sm{padding:10px 18px; font-size:.78rem;}
+.ripple{position:relative;}
+
+/* ---------- HEADER ---------- */
+header{
+  position:fixed; top:0; left:0; right:0; z-index:1000;
+  background:transparent;
+  transition:.35s;
+  padding:18px 0;
+}
+header.scrolled{
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(10px);
+  box-shadow:0 4px 22px rgba(0,0,0,.08);
+  padding:10px 0;
+}
+.nav-wrap{display:flex; align-items:center; justify-content:space-between;}
+.logo{display:flex; align-items:center; gap:10px; font-family:'Poppins',sans-serif; font-weight:900; font-size:1.35rem; color:var(--charcoal);}
+.logo .badge22{
+  width:42px;height:42px;border-radius:50%;
+  background:linear-gradient(135deg,var(--red),var(--red-dark));
+  color:#fff; display:flex; align-items:center; justify-content:center;
+  font-family:'Poppins'; font-weight:900; font-size:1.1rem;
+  box-shadow:0 6px 14px rgba(198,40,40,.4);
+  flex-shrink:0;
+}
+header.scrolled .logo{color:var(--charcoal);}
+nav ul{list-style:none; display:flex; gap:30px; align-items:center;}
+nav a.nav-link{font-family:'Montserrat'; font-weight:600; font-size:.86rem; color:var(--charcoal); position:relative; padding:4px 0;}
+nav a.nav-link::after{content:"";position:absolute;bottom:-3px;left:0;width:0;height:2px;background:var(--red);transition:.25s;}
+nav a.nav-link:hover::after{width:100%;}
+.header-ctas{display:flex; gap:10px; align-items:center;}
+.hamburger{display:none; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none;}
+.hamburger span{width:26px;height:2.5px;background:var(--charcoal);border-radius:2px;}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:100vh;
+  display:flex; align-items:center;
+  position:relative;
+  background:linear-gradient(120deg, rgba(20,10,6,.72), rgba(20,10,6,.42)), url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+  color:#fff;
+  padding-top:110px;
+}
+.hero::after{
+  content:"";
+  position:absolute; inset:0;
+  background:radial-gradient(circle at 80% 30%, rgba(249,168,37,.22), transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative; z-index:2; max-width:660px;}
+.hero .eyebrow{color:var(--gold-light);}
+.hero .eyebrow::before{background:var(--gold-light);}
+.hero h1{
+  font-size:clamp(2.4rem,5.6vw,4.1rem);
+  line-height:1.08;
+  margin-bottom:20px;
+  text-shadow:0 4px 24px rgba(0,0,0,.35);
+}
+.hero h1 .hl{color:var(--gold-light);}
+.hero p.lead{font-size:1.12rem; color:#f0e6da; max-width:520px; margin-bottom:30px;}
+.hero-ctas{display:flex; flex-wrap:wrap; gap:14px; margin-bottom:38px;}
+.hero-rating{display:flex; align-items:center; gap:12px; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.25); backdrop-filter:blur(6px); padding:12px 18px; border-radius:100px; width:fit-content;}
+.hero-rating .stars{color:var(--gold-light); letter-spacing:2px;}
+.hero-rating b{font-family:'Poppins'; font-size:1.1rem;}
+.hero-rating span{color:#e5dacb; font-size:.85rem;}
+
+.food-orbit{position:absolute; display:none;}
+@media(min-width:1080px){
+  .food-orbit{display:block;}
+}
+.stamp{
+  position:absolute; right:60px; bottom:60px; z-index:3;
+  width:132px; height:132px; border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold) 60%, #C97D00 100%);
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 16px 34px rgba(0,0,0,.35), inset 0 0 0 4px rgba(255,255,255,.35);
+  animation: spin 18s linear infinite;
+}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.stamp svg{width:110px;height:110px;}
+.stamp-core{
+  position:absolute; width:60px;height:60px; border-radius:50%;
+  background:var(--charcoal); color:#fff; display:flex; align-items:center; justify-content:center;
+  font-family:'Poppins'; font-weight:900; font-size:1rem; text-align:center; line-height:1.05;
+  animation: spin-rev 18s linear infinite;
+}
+@keyframes spin-rev{from{transform:rotate(0)}to{transform:rotate(-360deg)}}
+
+/* Ticker */
+.ticker{background:var(--charcoal); color:var(--gold-light); overflow:hidden; white-space:nowrap; padding:11px 0; font-family:'Montserrat'; font-weight:600; font-size:.82rem; letter-spacing:.05em;}
+.ticker-track{display:inline-block; padding-left:100%; animation:ticker 26s linear infinite;}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
+.ticker span{margin:0 30px;}
+.ticker i{color:var(--gold);}
+
+/* ---------- ABOUT ---------- */
+.about{padding:110px 0 90px; background:var(--cream);}
+.about-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;}
+.about-imgs{position:relative; height:460px;}
+.about-imgs img{position:absolute; border-radius:var(--radius); box-shadow:var(--shadow); object-fit:cover;}
+.about-imgs .img1{width:72%; height:78%; top:0; left:0;}
+.about-imgs .img2{width:52%; height:52%; bottom:0; right:0; border:6px solid var(--cream);}
+.about-badge{
+  position:absolute; top:20px; right:0; z-index:2;
+  background:#fff; border-radius:var(--radius); padding:16px 20px; box-shadow:var(--shadow);
+  display:flex; align-items:center; gap:12px;
+}
+.about-badge .stars{color:var(--gold); font-size:1rem;}
+.about-badge b{display:block; font-family:'Poppins'; font-size:1.3rem;}
+.about-copy p{color:#5b4f47; line-height:1.75; margin-bottom:16px; font-size:1.02rem;}
+.about-list{list-style:none; margin:26px 0; display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+.about-list li{display:flex; gap:10px; align-items:center; font-family:'Montserrat'; font-weight:600; font-size:.88rem;}
+.about-list i{color:var(--red);}
+
+/* ---------- WHY CHOOSE US ---------- */
+.why{padding:90px 0; background:#fff;}
+.why-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:20px;}
+.why-card{
+  background:var(--cream); border-radius:var(--radius); padding:28px 20px; text-align:center;
+  transition:.3s; border:1px solid transparent;
+}
+.why-card:hover{transform:translateY(-8px); box-shadow:var(--shadow); border-color:var(--gold);}
+.why-card .ic{
+  width:58px; height:58px; border-radius:50%; margin:0 auto 16px;
+  background:linear-gradient(135deg,var(--red),var(--gold));
+  display:flex; align-items:center; justify-content:center; color:#fff; font-size:1.3rem;
+}
+.why-card h4{font-size:.98rem; margin-bottom:6px;}
+.why-card p{font-size:.82rem; color:#7a6c62;}
+
+/* ---------- MENU ---------- */
+.menu{padding:100px 0; background:var(--cream);}
+.menu-tabs{display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-bottom:44px;}
+.menu-tab{
+  font-family:'Montserrat'; font-weight:700; font-size:.82rem;
+  padding:10px 20px; border-radius:100px; background:#fff; border:1px solid #eadfd2; cursor:pointer; transition:.25s;
+}
+.menu-tab.active, .menu-tab:hover{background:var(--red); color:#fff; border-color:var(--red);}
+.menu-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:26px;}
+.menu-panel{display:none;}
+.menu-panel.active{display:grid;}
+.food-card{
+  background:#fff; border-radius:var(--radius); overflow:hidden; box-shadow:0 8px 20px rgba(33,17,10,.06);
+  transition:.3s; position:relative;
+}
+.food-card:hover{transform:translateY(-8px); box-shadow:var(--shadow);}
+.food-card .fav{
+  position:absolute; top:12px; right:12px; width:34px; height:34px; border-radius:50%;
+  background:rgba(255,255,255,.9); display:flex; align-items:center; justify-content:center; color:var(--red); z-index:2; cursor:pointer;
+}
+.food-card .thumb{height:170px; overflow:hidden;}
+.food-card .thumb img{width:100%; height:100%; object-fit:cover; transition:.5s;}
+.food-card:hover .thumb img{transform:scale(1.09);}
+.food-card .body{padding:18px;}
+.food-card h4{font-size:1rem; margin-bottom:5px;}
+.food-card p{font-size:.8rem; color:#8a7c72; margin-bottom:10px; min-height:32px;}.food-card .stars{color:var(--gold); font-size:.78rem; margin-bottom:10px;}
+.food-card .stars{color:var(--gold); font-size:.78rem; margin-bottom:10px;}
+.food-card .foot{display:flex; align-items:center; justify-content:space-between;}
+.food-card .price{font-family:'Poppins'; font-weight:800; color:var(--red); font-size:1.05rem;}
+.add-cart{
+  width:38px; height:38px; border-radius:50%; background:var(--charcoal); color:#fff;
+  border:none; display:flex; align-items:center; justify-content:center; cursor:pointer; transition:.25s;
+}
+.add-cart:hover{background:var(--red); transform:rotate(90deg);}
+
+/* ---------- BEST SELLERS ---------- */
+.best{padding:100px 0; background:var(--charcoal); color:#fff; position:relative; overflow:hidden;}
+.best::before{content:"";position:absolute; inset:0; background:radial-gradient(circle at 15% 20%, rgba(198,40,40,.28), transparent 45%), radial-gradient(circle at 85% 80%, rgba(249,168,37,.2), transparent 45%);}
+.best .section-head h2, .best .section-head p{color:#fff;}
+.best .section-head p{color:#c9bdb2;}
+.best-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:20px; position:relative; z-index:1;}
+.best-card{background:#2b2523; border-radius:var(--radius); overflow:hidden; position:relative; transition:.3s;}
+.best-card:hover{transform:translateY(-6px);}
+.best-card .badge{
+  position:absolute; top:12px; left:12px; z-index:2; background:var(--red); color:#fff; font-family:'Montserrat'; font-weight:700;
+  font-size:.68rem; padding:5px 11px; border-radius:100px; letter-spacing:.04em;
+}
+.best-card img{height:150px; width:100%; object-fit:cover;}
+.best-card .body{padding:16px;}
+.best-card h4{color:#fff; font-size:.94rem; margin-bottom:6px;}
+.best-card .price{color:var(--gold-light); font-family:'Poppins'; font-weight:800;}
+
+/* ---------- DEALS ---------- */
+.deals{padding:100px 0; background:#fff;}
+.deals-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+.deal-card{
+  border-radius:var(--radius); overflow:hidden; position:relative; height:300px;
+  display:flex; align-items:flex-end; color:#fff;
+}
+.deal-card img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+.deal-card::after{content:"";position:absolute; inset:0; background:linear-gradient(to top, rgba(20,10,6,.9), rgba(20,10,6,.1) 60%);}
+.deal-card .content{position:relative; z-index:2; padding:24px;}
+.deal-card .discount{
+  background:var(--gold); color:var(--charcoal); font-family:'Poppins'; font-weight:800; font-size:.78rem;
+  padding:5px 12px; border-radius:100px; display:inline-block; margin-bottom:10px;
+}
+.deal-card h4{color:#fff; font-size:1.2rem; margin-bottom:6px;}
+.deal-card .timer{display:flex; gap:8px; margin-top:12px;}
+.deal-card .timer div{background:rgba(255,255,255,.16); border-radius:8px; padding:6px 10px; text-align:center; font-family:'Poppins'; font-weight:700; font-size:.9rem; min-width:46px;}
+.deal-card .timer span{display:block; font-size:.55rem; font-family:'Inter'; font-weight:400; text-transform:uppercase; letter-spacing:.05em; color:#e5dacb;}
+
+/* ---------- STATS ---------- */
+.stats{padding:70px 0; background:linear-gradient(135deg,var(--red),var(--red-dark)); color:#fff;}
+.stats-grid{display:grid; grid-template-columns:repeat(6,1fr); gap:20px; text-align:center;}
+.stat b{display:block; font-family:'Poppins'; font-size:2.1rem; font-weight:900; color:var(--gold-light);}
+.stat span{font-size:.78rem; color:#f4dfd0; font-family:'Montserrat'; font-weight:600;}
+
+/* ---------- GALLERY ---------- */
+.gallery{padding:100px 0; background:var(--cream);}
+.gallery-grid{
+  columns:4 220px; column-gap:16px;
+}
+.gallery-grid img{width:100%; border-radius:10px; margin-bottom:16px; cursor:pointer; transition:.4s; box-shadow:0 6px 16px rgba(0,0,0,.08);}
+.gallery-grid img:hover{transform:scale(1.03); filter:brightness(1.05);}
+
+/* ---------- FACILITIES ---------- */
+.facilities{padding:90px 0; background:#fff;}
+.fac-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:18px;}
+.fac-card{text-align:center; padding:20px 10px;}
+.fac-card i{font-size:1.7rem; color:var(--red); margin-bottom:12px;}
+.fac-card p{font-family:'Montserrat'; font-weight:600; font-size:.82rem;}
+
+/* ---------- REVIEWS ---------- */
+.reviews{padding:100px 0; background:var(--charcoal); color:#fff;}
+.reviews .section-head h2, .reviews .section-head p{color:#fff;}
+.reviews .section-head p{color:#c9bdb2;}
+.rating-badge{
+  display:flex; align-items:center; justify-content:center; gap:16px; margin-bottom:50px; flex-wrap:wrap;
+}
+.rating-badge .num{font-family:'Poppins'; font-size:3.4rem; font-weight:900; color:var(--gold-light);}
+.rating-badge .stars{color:var(--gold-light); font-size:1.4rem; letter-spacing:4px;}
+.review-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+.review-card{background:#2b2523; border-radius:var(--radius); padding:26px; position:relative;}
+.review-card .stars{color:var(--gold-light); font-size:.85rem; margin-bottom:14px;}
+.review-card p{color:#e3d8cc; font-size:.94rem; line-height:1.65; margin-bottom:18px;}
+.review-card .who{display:flex; align-items:center; gap:12px;}
+.review-card .avatar{
+  width:42px;height:42px;border-radius:50%; background:linear-gradient(135deg,var(--red),var(--gold));
+  display:flex; align-items:center; justify-content:center; font-family:'Poppins'; font-weight:800; color:#fff;
+}
+.review-card .who b{display:block; font-size:.88rem;}
+.review-card .who span{font-size:.74rem; color:#a99c90;}
+
+/* ---------- FAQ ---------- */
+.faq{padding:100px 0; background:#fff;}
+.faq-list{max-width:800px; margin:0 auto;}
+.faq-item{border-bottom:1px solid #eee3d6; padding:22px 0;}
+.faq-q{display:flex; justify-content:space-between; align-items:center; cursor:pointer; font-family:'Poppins'; font-weight:700; font-size:1.02rem;}
+.faq-q i{color:var(--red); transition:.3s;}
+.faq-item.open .faq-q i{transform:rotate(135deg);}
+.faq-a{max-height:0; overflow:hidden; transition:.35s; color:#6b5f57; font-size:.92rem; line-height:1.6;}
+.faq-item.open .faq-a{max-height:200px; margin-top:14px;}
+
+/* ---------- CONTACT ---------- */
+.contact{padding:100px 0; background:var(--cream);}
+.contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:start;}
+.contact-card{background:#fff; border-radius:var(--radius); padding:36px; box-shadow:var(--shadow);}
+.contact-row{display:flex; gap:16px; margin-bottom:26px;}
+.contact-row .ic{
+  width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg,var(--red),var(--gold));
+  color:#fff; display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.contact-row h5{font-family:'Poppins'; font-size:.98rem; margin-bottom:3px;}
+.contact-row p{font-size:.88rem; color:#6b5f57;}
+.contact-ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:6px;}
+.map-frame{border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); height:100%; min-height:420px;}
+.map-frame iframe{width:100%; height:100%; min-height:420px; border:0;}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--charcoal); color:#c9bdb2; padding:70px 0 26px;}
+.footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:40px; margin-bottom:50px;}
+.footer-logo{display:flex; align-items:center; gap:10px; font-family:'Poppins'; font-weight:900; font-size:1.3rem; color:#fff; margin-bottom:14px;}
+footer h5{color:#fff; font-family:'Poppins'; font-size:1rem; margin-bottom:18px;}
+footer ul{list-style:none;}
+footer li{margin-bottom:11px; font-size:.87rem;}
+footer a:hover{color:var(--gold-light);}
+.footer-rating{display:flex; align-items:center; gap:8px; margin:16px 0;}
+.footer-rating .stars{color:var(--gold-light);}
+.social{display:flex; gap:10px; margin-top:16px;}
+.social a{width:36px;height:36px;border-radius:50%; background:#332c28; display:flex; align-items:center; justify-content:center; transition:.25s;}
+.social a:hover{background:var(--red);}
+.newsletter{display:flex; margin-top:10px;}
+.newsletter input{flex:1; padding:12px 14px; border-radius:100px 0 0 100px; border:none; font-family:'Inter'; font-size:.85rem;}
+.newsletter button{border-radius:0 100px 100px 0; border:none; background:var(--red); color:#fff; padding:0 18px; cursor:pointer;}
+.footer-bottom{border-top:1px solid #3a322e; padding-top:24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:.8rem;}
+
+/* ---------- FLOATING BUTTONS ---------- */
+.fab-stack{position:fixed; right:22px; bottom:22px; z-index:900; display:flex; flex-direction:column; gap:12px;}
+.fab{
+  width:54px; height:54px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  color:#fff; box-shadow:0 10px 22px rgba(0,0,0,.28); font-size:1.15rem; transition:.25s; position:relative;
+}
+.fab.order{background:var(--red);}
+.fab.call{background:var(--charcoal);}
+.fab.direction{background:var(--gold); color:var(--charcoal);}
+.fab.top{background:#fff; color:var(--charcoal); opacity:0; pointer-events:none;}
+.fab.top.show{opacity:1; pointer-events:auto;}
+.fab:hover{transform:scale(1.1);}
+
+/* ---------- REVEAL / MISC ---------- */
+[data-aos]{}
+.divider-gold{width:60px; height:3px; background:var(--gold); margin:0 auto 20px; border-radius:3px;}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:1100px){
+  .why-grid, .best-grid{grid-template-columns:repeat(3,1fr);}
+  .menu-grid{grid-template-columns:repeat(3,1fr);}
+  .stats-grid{grid-template-columns:repeat(3,1fr); row-gap:30px;}
+  .fac-grid{grid-template-columns:repeat(3,1fr); row-gap:26px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:900px){
+  nav ul, .header-ctas{display:none;}
+  .hamburger{display:flex;}
+  .about-grid, .contact-grid, .deals-grid{grid-template-columns:1fr;}
+  .about-imgs{height:340px; margin-bottom:20px;}
+  .review-grid{grid-template-columns:1fr;}
+  .stamp{width:96px;height:96px; right:20px; bottom:20px;}
+  .stamp svg{width:80px;height:80px;}
+  .stamp-core{width:44px;height:44px; font-size:.72rem;}
+}
+@media(max-width:640px){
+  .why-grid, .best-grid{grid-template-columns:repeat(2,1fr);}
+  .menu-grid{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .fac-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .gallery-grid{columns:2 160px;}
+  .rating-badge .num{font-size:2.4rem;}
+}
+
+/* Mobile nav drawer */
+.mobile-nav{
+  position:fixed; top:0; right:-100%; width:78%; max-width:320px; height:100vh; background:#fff; z-index:1100;
+  transition:.35s; box-shadow:-10px 0 30px rgba(0,0,0,.2); padding:30px 26px;
+}
+.mobile-nav.open{right:0;}
+.mobile-nav ul{list-style:none; margin-top:40px;}
+.mobile-nav li{margin-bottom:22px;}
+.mobile-nav a{font-family:'Montserrat'; font-weight:700; font-size:1rem;}
+.mobile-nav .close-nav{position:absolute; top:22px; right:22px; font-size:1.4rem; cursor:pointer; background:none;border:none;}
+.overlay{position:fixed; inset:0; background:rgba(0,0,0,.4); z-index:1050; display:none;}
+.overlay.show{display:block;}
+
+@media(prefers-reduced-motion: reduce){
+  *{animation:none !important; transition:none !important;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <div class="container nav-wrap">
+    <a href="#home" class="logo"><span class="badge22">22</span> Kitchen 22</a>
+    <nav>
+      <ul>
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#menu">Menu</a></li>
+        <li><a class="nav-link" href="#deals">Deals</a></li>
+        <li><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-ctas">
+      <a href="tel:+27100232622" class="btn btn-outline btn-sm"><i class="fa-solid fa-phone"></i> Call Now</a>
+      <a href="#menu" class="btn btn-primary btn-sm"><i class="fa-solid fa-bag-shopping"></i> Order Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+<div class="mobile-nav" id="mobileNav">
+  <button class="close-nav" id="closeNav"><i class="fa-solid fa-xmark"></i></button>
+  <div class="logo"><span class="badge22">22</span> Kitchen 22</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#deals">Deals</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:+27100232622" class="btn btn-primary" style="width:100%; justify-content:center; margin-top:10px;"><i class="fa-solid fa-phone"></i> Call Now</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="container hero-inner" data-aos="fade-up">
+    <div class="eyebrow"><i class="fa-solid fa-star"></i> Kempton Park's 5.0★ Fast Food Favourite</div>
+    <h1>Fresh, Hot &amp; <span class="hl">Delicious</span> — Every Bite Matters</h1>
+    <p class="lead">Experience unforgettable flavours at Kitchen 22 Fast Food Restaurant — where every burger, wrap and plate of wings is made fresh, fast, and full of flavour.</p>
+    <div class="hero-ctas">
+      <a href="#menu" class="btn btn-primary"><i class="fa-solid fa-bag-shopping"></i> Order Now</a>
+      <a href="#menu" class="btn btn-light"><i class="fa-solid fa-utensils"></i> View Menu</a>
+      <a href="#contact" class="btn btn-outline" style="color:var(--gold-light); border-color:var(--gold-light);"><i class="fa-regular fa-calendar-check"></i> Book a Table</a>
+      <a href="tel:+27100232622" class="btn btn-outline" style="color:var(--gold-light); border-color:var(--gold-light);"><i class="fa-solid fa-phone"></i> Call Now</a>
+    </div>
+    <div class="hero-rating">
+      <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+      <b>5.0 / 5</b>
+      <span>Google Rating · 7 Noordrand Rd, Kempton Park</span>
+    </div>
+  </div>
+
+  <div class="stamp" aria-hidden="true">
+    <div class="stamp-core">FRESH<br>DAILY</div>
+    <svg viewBox="0 0 130 130"><path id="circlePath" fill="none" d="M 65,65 m -48,0 a 48,48 0 1,1 96,0 a 48,48 0 1,1 -96,0"/>
+      <text font-family="Montserrat, sans-serif" font-weight="700" font-size="10" fill="#212121" letter-spacing="2">
+        <textPath href="#circlePath" startOffset="0%">KITCHEN 22 • KEMPTON PARK • FAST FOOD •</textPath>
+      </text>
+    </svg>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span><i class="fa-solid fa-fire"></i> Signature Burger Combo — Limited Time</span>
+    <span><i class="fa-solid fa-star"></i> Rated 5.0 on Google</span>
+    <span><i class="fa-solid fa-truck"></i> Takeaway &amp; Delivery Available</span>
+    <span><i class="fa-solid fa-fire"></i> Family Chicken Bucket Deal</span>
+    <span><i class="fa-solid fa-star"></i> Fresh Ingredients Daily</span>
+    <span><i class="fa-solid fa-truck"></i> Open 7 Days a Week</span>
+    <span><i class="fa-solid fa-fire"></i> Signature Burger Combo — Limited Time</span>
+    <span><i class="fa-solid fa-star"></i> Rated 5.0 on Google</span>
+    <span><i class="fa-solid fa-truck"></i> Takeaway &amp; Delivery Available</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-imgs" data-aos="fade-right">
+      <img class="img1" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Kitchen 22 dining area">
+      <img class="img2" src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80" alt="Fresh burger at Kitchen 22">
+      <div class="about-badge">
+        <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+        <div><b>5.0</b><span style="font-size:.72rem; color:#8a7c72;">Google Rating</span></div>
+      </div>
+    </div>
+    <div class="about-copy" data-aos="fade-left">
+      <div class="eyebrow">Our Story</div>
+      <h2>Freshly Made. Fast Served. Always Delicious.</h2>
+      <p>Kitchen 22 Fast Food Restaurant is Kempton Park's go-to spot for freshly prepared meals made with quality ingredients. From sizzling burgers to golden fried chicken, every dish is cooked to order with care.</p>
+      <p>Our warm, welcoming atmosphere and fast, friendly service make us a favourite for families, friends and hungry regulars alike — whether you're dining in, grabbing takeaway, or ordering delivery.</p>
+      <ul class="about-list">
+        <li><i class="fa-solid fa-leaf"></i> Fresh Ingredients</li>
+        <li><i class="fa-solid fa-bolt"></i> Fast Service</li>
+        <li><i class="fa-solid fa-people-roof"></i> Family Friendly</li>
+        <li><i class="fa-solid fa-tag"></i> Affordable Prices</li>
+      </ul>
+      <a href="#menu" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> Explore Our Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">Why Kitchen 22</div>
+      <h2>Made For People Who Take Their Food Seriously</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos="fade-up" data-aos-delay="0"><div class="ic"><i class="fa-solid fa-leaf"></i></div><h4>Fresh Ingredients</h4><p>Prepped daily, never frozen shortcuts.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="50"><div class="ic"><i class="fa-solid fa-fire-burner"></i></div><h4>Delicious Recipes</h4><p>Signature flavours you'll crave again.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="100"><div class="ic"><i class="fa-solid fa-bolt"></i></div><h4>Fast Service</h4><p>Hot food, minimal wait.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="150"><div class="ic"><i class="fa-solid fa-people-roof"></i></div><h4>Family Friendly</h4><p>Seating and menu for every age.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="200"><div class="ic"><i class="fa-solid fa-tags"></i></div><h4>Affordable Prices</h4><p>Great meals that don't break the bank.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="0"><div class="ic"><i class="fa-solid fa-star"></i></div><h4>5-Star Rating</h4><p>Trusted by our Kempton Park community.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="50"><div class="ic"><i class="fa-solid fa-broom"></i></div><h4>Clean Environment</h4><p>Spotless dining, every visit.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="100"><div class="ic"><i class="fa-solid fa-truck-fast"></i></div><h4>Takeaway &amp; Delivery</h4><p>Enjoy Kitchen 22 anywhere.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="150"><div class="ic"><i class="fa-solid fa-hat-chef"></i></div><h4>Experienced Chefs</h4><p>Skilled hands behind every plate.</p></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="200"><div class="ic"><i class="fa-solid fa-handshake"></i></div><h4>Great Service</h4><p>Friendly faces, every single time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">Our Menu</div>
+      <h2>Everything Made Fresh, Made To Order</h2>
+      <p>Browse our full menu — burgers, pizza, chicken, wraps, sides, drinks and desserts.</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-tab="burgers">Burgers</button>
+      <button class="menu-tab" data-tab="pizza">Pizza</button>
+      <button class="menu-tab" data-tab="chicken">Chicken</button>
+      <button class="menu-tab" data-tab="wraps">Wraps</button>
+      <button class="menu-tab" data-tab="sides">Fries &amp; Sides</button>
+      <button class="menu-tab" data-tab="drinks">Drinks</button>
+      <button class="menu-tab" data-tab="desserts">Desserts</button>
+    </div>
+
+    <!-- Burgers -->
+    <div class="menu-grid menu-panel active" id="burgers">
+      <div class="food-card" data-aos="fade-up"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Classic Burger"></div><div class="body"><h4>Classic Burger</h4><p>Beef patty, lettuce, tomato &amp; house sauce.</p><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><div class="foot"><span class="price">R59</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card" data-aos="fade-up" data-aos-delay="50"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=500&q=80" alt="Cheese Burger"></div><div class="body"><h4>Cheese Burger</h4><p>Melted cheddar over a juicy beef patty.</p><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><div class="foot"><span class="price">R65</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card" data-aos="fade-up" data-aos-delay="100"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=500&q=80" alt="Chicken Burger"></div><div class="body"><h4>Chicken Burger</h4><p>Crispy fried chicken fillet, pickles &amp; mayo.</p><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><div class="foot"><span class="price">R62</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card" data-aos="fade-up" data-aos-delay="150"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=500&q=80" alt="Double Beef Burger"></div><div class="body"><h4>Double Beef Burger</h4><p>Two beef patties stacked high with cheese.</p><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><div class="foot"><span class="price">R79</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+    </div>
+
+    <!-- Pizza -->
+    <div class="menu-grid menu-panel" id="pizza">
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Margherita Pizza"></div><div class="body"><h4>Margherita</h4><p>Tomato, mozzarella &amp; fresh basil.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R89</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=500&q=80" alt="Pepperoni Pizza"></div><div class="body"><h4>Pepperoni</h4><p>Loaded with spicy pepperoni &amp; cheese.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R99</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=500&q=80" alt="BBQ Chicken Pizza"></div><div class="body"><h4>BBQ Chicken</h4><p>Grilled chicken, BBQ sauce &amp; red onion.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R105</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1511689660979-10d2b1aada49?auto=format&fit=crop&w=500&q=80" alt="Veggie Pizza"></div><div class="body"><h4>Veggie Pizza</h4><p>Peppers, mushroom, olives &amp; corn.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R85</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+    </div>
+
+    <!-- Chicken -->
+    <div class="menu-grid menu-panel" id="chicken">
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=500&q=80" alt="Fried Chicken"></div><div class="body"><h4>Fried Chicken</h4><p>Golden, crispy &amp; perfectly seasoned.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R75</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=500&q=80" alt="Grilled Chicken"></div><div class="body"><h4>Grilled Chicken</h4><p>Flame-grilled with our house spice rub.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R78</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=500&q=80" alt="Chicken Wings"></div><div class="body"><h4>Chicken Wings</h4><p>Tossed in your choice of sauce.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R69</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1626082927389-6cd097cee6a6?auto=format&fit=crop&w=500&q=80" alt="Chicken Strips"></div><div class="body"><h4>Chicken Strips</h4><p>Crispy strips with dipping sauce.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R65</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+    </div>
+
+    <!-- Wraps -->
+    <div class="menu-grid menu-panel" id="wraps">
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=500&q=80" alt="Chicken Wrap"></div><div class="body"><h4>Chicken Wrap</h4><p>Grilled chicken, lettuce &amp; house sauce.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R55</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1626200926749-33607a6b6fe2?auto=format&fit=crop&w=500&q=80" alt="Beef Wrap"></div><div class="body"><h4>Beef Wrap</h4><p>Seasoned beef strips with fresh veg.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R58</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1600850056064-a8b380df8395?auto=format&fit=crop&w=500&q=80" alt="Veggie Wrap"></div><div class="body"><h4>Veggie Wrap</h4><p>Grilled vegetables &amp; a creamy dressing.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R49</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+    </div>
+
+    <!-- Sides -->
+    <div class="menu-grid menu-panel" id="sides">
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=80" alt="French Fries"></div><div class="body"><h4>French Fries</h4><p>Crispy golden fries, salted just right.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R32</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=500&q=80" alt="Loaded Fries"></div><div class="body"><h4>Loaded Fries</h4><p>Cheese, bacon bits &amp; special sauce.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R48</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=500&q=80" alt="Onion Rings"></div><div class="body"><h4>Onion Rings</h4><p>Crunchy battered onion rings.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R36</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1619535212259-6b6c8b3f8f8e?auto=format&fit=crop&w=500&q=80" alt="Garlic Bread"></div><div class="body"><h4>Garlic Bread</h4><p>Toasted &amp; buttery with garlic herb.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R38</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+    </div>
+
+    <!-- Drinks -->
+    <div class="menu-grid menu-panel" id="drinks">
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=500&q=80" alt="Soft Drinks"></div><div class="body"><h4>Soft Drinks</h4><p>Ice-cold classics, your choice.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R22</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=500&q=80" alt="Milkshakes"></div><div class="body"><h4>Milkshakes</h4><p>Thick, creamy &amp; made fresh.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R38</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=500&q=80" alt="Fresh Juices"></div><div class="body"><h4>Fresh Juices</h4><p>Freshly squeezed, no shortcuts.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R30</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=80" alt="Coffee"></div><div class="body"><h4>Coffee</h4><p>Rich &amp; freshly brewed.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R24</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+    </div>
+
+    <!-- Desserts -->
+    <div class="menu-grid menu-panel" id="desserts">
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=500&q=80" alt="Ice Cream"></div><div class="body"><h4>Ice Cream</h4><p>Creamy scoops in classic flavours.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R28</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80" alt="Chocolate Cake"></div><div class="body"><h4>Chocolate Cake</h4><p>Rich, moist &amp; deeply chocolatey.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R42</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80" alt="Brownie"></div><div class="body"><h4>Brownie</h4><p>Fudgy, warm &amp; served with love.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R35</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+      <div class="food-card"><span class="fav"><i class="fa-regular fa-heart"></i></span><div class="thumb"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="Cheesecake"></div><div class="body"><h4>Cheesecake</h4><p>Smooth, creamy &amp; perfectly balanced.</p><div class="stars">★★★★★</div><div class="foot"><span class="price">R45</span><button class="add-cart"><i class="fa-solid fa-plus"></i></button></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEST SELLERS ============ -->
+<section class="best">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center; color:var(--gold-light);">Customer Favourites</div>
+      <h2>Our Best Sellers</h2>
+      <p>The dishes our regulars keep coming back for.</p>
+    </div>
+    <div class="best-grid">
+      <div class="best-card" data-aos="fade-up"><span class="badge">Best Seller</span><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=400&q=80" alt="Signature Burger"><div class="body"><h4>Signature Burger</h4><span class="price">R85</span></div></div>
+      <div class="best-card" data-aos="fade-up" data-aos-delay="50"><span class="badge">Hot</span><img src="https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=400&q=80" alt="BBQ Chicken Pizza"><div class="body"><h4>BBQ Chicken Pizza</h4><span class="price">R105</span></div></div>
+      <div class="best-card" data-aos="fade-up" data-aos-delay="100"><span class="badge">Crowd Favourite</span><img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=400&q=80" alt="Crispy Chicken Wings"><div class="body"><h4>Crispy Chicken Wings</h4><span class="price">R69</span></div></div>
+      <div class="best-card" data-aos="fade-up" data-aos-delay="150"><span class="badge">Loaded</span><img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&w=400&q=80" alt="Loaded Fries"><div class="body"><h4>Loaded Fries</h4><span class="price">R48</span></div></div>
+      <div class="best-card" data-aos="fade-up" data-aos-delay="200"><span class="badge">Family Size</span><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=400&q=80" alt="Family Combo Meal"><div class="body"><h4>Family Combo Meal</h4><span class="price">R249</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMBO DEALS ============ -->
+<section class="deals" id="deals">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">Combo Deals</div>
+      <h2>More Flavour, Better Value</h2>
+      <p>Grab one of our limited-time combo specials.</p>
+    </div>
+    <div class="deals-grid">
+      <div class="deal-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Burger Fries Drink Combo">
+        <div class="content">
+          <span class="discount">SAVE 20%</span>
+          <h4>Burger + Fries + Drink</h4>
+          <div class="timer">
+            <div>12<span>Hrs</span></div><div>45<span>Min</span></div><div>10<span>Sec</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="deal-card" data-aos="fade-up" data-aos-delay="80">
+        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=700&q=80" alt="Family Meal Combo">
+        <div class="content">
+          <span class="discount">FAMILY DEAL</span>
+          <h4>Family Meal Combo</h4>
+          <div class="timer">
+            <div>08<span>Hrs</span></div><div>22<span>Min</span></div><div>50<span>Sec</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="deal-card" data-aos="fade-up" data-aos-delay="160">
+        <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=700&q=80" alt="Chicken Bucket Deal">
+        <div class="content">
+          <span class="discount">BUCKET DEAL</span>
+          <h4>Chicken Bucket Deal</h4>
+          <div class="timer">
+            <div>05<span>Hrs</span></div><div>18<span>Min</span></div><div>33<span>Sec</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat" data-aos="fade-up"><b class="counter" data-target="5" data-decimal="1">0</b><span>Customer Rating</span></div>
+    <div class="stat" data-aos="fade-up" data-aos-delay="50"><b class="counter" data-target="10000">0</b><span>Happy Customers</span></div>
+    <div class="stat" data-aos="fade-up" data-aos-delay="100"><b class="counter" data-target="100">0</b><span>Menu Items</span></div>
+    <div class="stat" data-aos="fade-up" data-aos-delay="150"><b>7</b><span>Days a Week</span></div>
+    <div class="stat" data-aos="fade-up" data-aos-delay="200"><b>Daily</b><span>Fresh Ingredients</span></div>
+    <div class="stat" data-aos="fade-up" data-aos-delay="250"><b>Fast</b><span>Friendly Service</span></div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">Gallery</div>
+      <h2>A Taste of Kitchen 22</h2>
+      <p>A look inside our restaurant and kitchen.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=500&q=80" alt="Restaurant exterior" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=500&q=80" alt="Dining area" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=500&q=80" alt="Kitchen" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Burger" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Pizza" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=500&q=80" alt="Fried chicken" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=80" alt="Fries" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=500&q=80" alt="Milkshake" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="Dessert" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=500&q=80" alt="Staff serving customers" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=500&q=80" alt="Customers enjoying meal" data-aos="fade-up">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=500&q=80" alt="Burger close-up" data-aos="fade-up">
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACILITIES ============ -->
+<section class="facilities">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">Facilities</div>
+      <h2>Everything You Need For A Great Visit</h2>
+    </div>
+    <div class="fac-grid">
+      <div class="fac-card" data-aos="fade-up"><i class="fa-solid fa-utensils"></i><p>Dine-In</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="30"><i class="fa-solid fa-bag-shopping"></i><p>Takeaway</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="60"><i class="fa-solid fa-truck-fast"></i><p>Delivery</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="90"><i class="fa-solid fa-people-roof"></i><p>Family Seating</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="120"><i class="fa-solid fa-square-parking"></i><p>Free Parking</p></div>
+      <div class="fac-card" data-aos="fade-up"><i class="fa-solid fa-wind"></i><p>Air Conditioning</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="30"><i class="fa-solid fa-credit-card"></i><p>Card Payments</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="60"><i class="fa-solid fa-money-bill-wave"></i><p>Cash Payments</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="90"><i class="fa-solid fa-wifi"></i><p>Free Wi-Fi</p></div>
+      <div class="fac-card" data-aos="fade-up" data-aos-delay="120"><i class="fa-solid fa-restroom"></i><p>Clean Restrooms</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center; color:var(--gold-light);">Customer Reviews</div>
+      <h2>What Our Customers Say</h2>
+    </div>
+    <div class="rating-badge" data-aos="zoom-in">
+      <span class="num">5.0</span>
+      <div><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><p style="color:#c9bdb2; font-size:.85rem; margin-top:4px;">Based on Google Reviews</p></div>
+    </div>
+    <div class="review-grid">
+      <div class="review-card" data-aos="fade-up"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Fantastic food, generous portions, and friendly service."</p><div class="who"><div class="avatar">T</div><div><b>Thabo M.</b><span>Kempton Park</span></div></div></div>
+      <div class="review-card" data-aos="fade-up" data-aos-delay="80"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"One of the best fast food restaurants in Kempton Park."</p><div class="who"><div class="avatar">L</div><div><b>Lerato N.</b><span>Kempton Park</span></div></div></div>
+      <div class="review-card" data-aos="fade-up" data-aos-delay="160"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Fresh ingredients, quick preparation, and excellent value."</p><div class="who"><div class="avatar">J</div><div><b>Johan P.</b><span>Kempton Park</span></div></div></div>
+      <div class="review-card" data-aos="fade-up"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Clean restaurant with a welcoming atmosphere."</p><div class="who"><div class="avatar">S</div><div><b>Sipho K.</b><span>Kempton Park</span></div></div></div>
+      <div class="review-card" data-aos="fade-up" data-aos-delay="80"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Highly recommended for families and takeaway."</p><div class="who"><div class="avatar">A</div><div><b>Aisha R.</b><span>Kempton Park</span></div></div></div>
+      <div class="review-card" data-aos="fade-up" data-aos-delay="160"><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Quick, tasty and always consistent. My go-to spot."</p><div class="who"><div class="avatar">M</div><div><b>Michael D.</b><span>Kempton Park</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">FAQ</div>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <div class="faq-q">Do you offer takeaway? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">Yes! Kitchen 22 offers full takeaway service — order in-store or by phone.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is delivery available? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">Yes, we offer delivery around Kempton Park. Call us to place your order.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I reserve a table? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">Absolutely — call us or use the reservation button to book your table in advance.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What are your opening hours? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">We're open 7 days a week, from morning until late evening. Call us for today's hours.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you accept card payments? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">Yes, we accept both card and cash payments for your convenience.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you have vegetarian options? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">Yes, our menu includes veggie pizza, veggie wraps and more.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are combo meals available? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">Yes, check out our Combo Deals section for great value bundles.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Where are you located? <i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a">We're at 7 Noordrand Road, Kempton Park, 1620, South Africa.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <div class="eyebrow" style="justify-content:center;">Get In Touch</div>
+      <h2>Visit Us or Get In Touch</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card" data-aos="fade-right">
+        <div class="contact-row">
+          <div class="ic"><i class="fa-solid fa-phone"></i></div>
+          <div><h5>Phone</h5><p>+27 100 232 622</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="ic"><i class="fa-solid fa-location-dot"></i></div>
+          <div><h5>Address</h5><p>7 Noordrand Road, Kempton Park, 1620, South Africa</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="ic"><i class="fa-solid fa-star"></i></div>
+          <div><h5>Google Rating</h5><p>5.0 / 5 — Rated by our happy customers</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="ic"><i class="fa-solid fa-clock"></i></div>
+          <div><h5>Open</h5><p>7 Days a Week</p></div>
+        </div>
+        <div class="contact-ctas">
+          <a href="tel:+27100232622" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Call Now</a>
+          <a href="https://maps.app.goo.gl/G6sbW5PHWkBjzihb8" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+          <a href="#" class="btn btn-outline"><i class="fa-regular fa-calendar-check"></i> Reserve Table</a>
+          <a href="#menu" class="btn btn-outline"><i class="fa-solid fa-bag-shopping"></i> Order Online</a>
+        </div>
+      </div>
+      <div class="map-frame" data-aos="fade-left">
+        <iframe src="https://www.google.com/maps?q=7+Noordrand+Road,+Kempton+Park,+1620,+South+Africa&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Kitchen 22 location map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="badge22">22</span> Kitchen 22</div>
+        <p style="font-size:.87rem; line-height:1.6; color:#a99c90;">Fresh, hot &amp; delicious fast food in the heart of Kempton Park. Every bite matters.</p>
+        <div class="footer-rating"><span class="stars">★★★★★</span><span style="font-size:.85rem;">5.0 Google Rating</span></div>
+        <div class="social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#deals">Combo Deals</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Menu Categories</h5>
+        <ul>
+          <li><a href="#menu">Burgers</a></li>
+          <li><a href="#menu">Pizza</a></li>
+          <li><a href="#menu">Chicken</a></li>
+          <li><a href="#menu">Wraps</a></li>
+          <li><a href="#menu">Fries &amp; Sides</a></li>
+          <li><a href="#menu">Desserts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact &amp; Hours</h5>
+        <ul>
+          <li><i class="fa-solid fa-phone" style="color:var(--gold-light); margin-right:6px;"></i>+27 100 232 622</li>
+          <li><i class="fa-solid fa-location-dot" style="color:var(--gold-light); margin-right:6px;"></i>7 Noordrand Road, Kempton Park, 1620</li>
+          <li><i class="fa-solid fa-clock" style="color:var(--gold-light); margin-right:6px;"></i>Open 7 Days a Week</li>
+        </ul>
+        <h5 style="margin-top:20px;">Newsletter</h5>
+        <div class="newsletter">
+          <input type="email" placeholder="Your email address">
+          <button type="button"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Kitchen 22 Fast Food Restaurant. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING BUTTONS ============ -->
+<div class="fab-stack">
+  <a href="#" class="fab top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  <a href="https://maps.app.goo.gl/G6sbW5PHWkBjzihb8" target="_blank" rel="noopener" class="fab direction" aria-label="Get directions"><i class="fa-solid fa-diamond-turn-right"></i></a>
+  <a href="tel:+27100232622" class="fab call" aria-label="Call now"><i class="fa-solid fa-phone"></i></a>
+  <a href="#menu" class="fab order" aria-label="Order now"><i class="fa-solid fa-bag-shopping"></i></a>
+</div>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+AOS.init({duration:700, once:true, offset:60});
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Sticky header
+const header = document.getElementById('site-header');
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', ()=>{
+  if(window.scrollY > 60){ header.classList.add('scrolled'); } else { header.classList.remove('scrolled'); }
+  if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+});
+
+// Mobile nav
+const hamburger = document.getElementById('hamburger');
+const mobileNav = document.getElementById('mobileNav');
+const overlay = document.getElementById('overlay');
+const closeNav = document.getElementById('closeNav');
+function openNav(){ mobileNav.classList.add('open'); overlay.classList.add('show'); }
+function shutNav(){ mobileNav.classList.remove('open'); overlay.classList.remove('show'); }
+hamburger.addEventListener('click', openNav);
+closeNav.addEventListener('click', shutNav);
+overlay.addEventListener('click', shutNav);
+mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click', shutNav));
+
+// Menu tabs
+const tabs = document.querySelectorAll('.menu-tab');
+const panels = document.querySelectorAll('.menu-panel');
+tabs.forEach(tab=>{
+  tab.addEventListener('click', ()=>{
+    tabs.forEach(t=>t.classList.remove('active'));
+    panels.forEach(p=>p.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.tab).classList.add('active');
+  });
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.querySelector('.faq-q').addEventListener('click', ()=>{
+    const isOpen = item.classList.contains('open');
+    // document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open')); // Allow multiple open
+    if(!isOpen) item.classList.add('open');
+  });
+});
+
+// Favourite icon toggle
+document.querySelectorAll('.fav').forEach(f=>{
+  f.addEventListener('click', ()=>{
+    const icon = f.querySelector('i');
+    icon.classList.toggle('fa-regular');
+    icon.classList.toggle('fa-solid');
+    icon.style.color = icon.classList.contains('fa-solid') ? '#C62828' : '';
+  });
+});
+
+// Add to cart micro feedback
+document.querySelectorAll('.add-cart').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const icon = btn.querySelector('i');
+    icon.classList.remove('fa-plus');
+    icon.classList.add('fa-check');
+    setTimeout(()=>{ icon.classList.remove('fa-check'); icon.classList.add('fa-plus'); }, 1200);
+  });
+});
+
+// Animated counters
+const counters = document.querySelectorAll('.counter');
+const counterObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      const el = entry.target;
+      const target = parseFloat(el.dataset.target);
+      const decimal = parseInt(el.dataset.decimal || 0);
+      let cur = 0;
+      const step = target / 60;
+      const tick = ()=>{
+        cur += step;
+        if(cur >= target){ el.textContent = decimal ? target.toFixed(decimal) : Math.round(target).toLocaleString()+'+'; return; }
+        el.textContent = decimal ? cur.toFixed(decimal) : Math.round(cur).toLocaleString();
+        requestAnimationFrame(tick);
+      };
+      tick();
+      counterObserver.unobserve(el);
+    }
+  });
+},{threshold:0.5});
+counters.forEach(c=>counterObserver.observe(c));
+
+// Countdown timers for combo deals
+function startCountdown(el, hours){
+  let target = Date.now() + hours*3600*1000;
+  const boxes = el.querySelectorAll('.timer div');
+  function update(){
+    let diff = Math.max(0, target - Date.now());
+    let h = Math.floor(diff/3600000);
+    let m = Math.floor((diff%3600000)/60000);
+    let s = Math.floor((diff%60000)/1000);
+    boxes[0].childNodes[0].textContent = String(h).padStart(2,'0');
+    boxes[1].childNodes[0].textContent = String(m).padStart(2,'0');
+    boxes[2].childNodes[0].textContent = String(s).padStart(2,'0');
+    if(diff<=0){ target = Date.now() + hours*3600*1000; }
+  }
+  update();
+  setInterval(update, 1000);
+}
+document.querySelectorAll('.deal-card').forEach((el,i)=>startCountdown(el, [12,8,5][i]||10));
+</script>
+</body>
+</html>
